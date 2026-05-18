@@ -19,7 +19,7 @@
 
 # Comunicação
 
-Toda comunicação oficial ocorre via Discord
+Toda comunicação oficial ocorre via Discord e grupo de WhatsApp
 
 ---
 
