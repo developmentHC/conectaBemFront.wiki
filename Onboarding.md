@@ -7,7 +7,6 @@
 3. [Board de Desenvolvimento](https://github.com/users/developmentHC/projects/5)
 4. [Board de Design](https://www.figma.com/design/NtXWClFNNGscXzSd38vwmX/Squad-Design_ConectaBem_v.28.07.25?node-id=3498-33452&p=f&t=crH5yoLau58Stx8N-0)
 
----
 
 # Ferramentas necessárias
 
@@ -15,13 +14,9 @@
 - Discord
 - Figma
 
----
-
 # Comunicação
 
 Toda comunicação oficial ocorre via Discord e grupo de WhatsApp
-
----
 
 # Organização
 
