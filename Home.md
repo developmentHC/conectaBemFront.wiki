@@ -1,6 +1,6 @@
 # ConectaBem — Wiki do Projeto
 
-Bem-vindo(a) à wiki oficial do projeto ConectaBem.
+Bem-vind@ à wiki oficial do projeto ConectaBem.
 
 ## Objetivo do Projeto
 
