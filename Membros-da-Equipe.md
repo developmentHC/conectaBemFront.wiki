@@ -8,13 +8,9 @@ Esta página reúne os membros participantes do projeto ConectaBem, suas respect
 - Função: Product Owner (PO)
 - Discord: @bpatriotaa
 
----
-
 ## Matheus
 - Função: 
 - Discord: @mat_tav
-
----
 
 ## Tarcísio Pedro
 - Função: Tech Lead
@@ -26,8 +22,6 @@ Esta página reúne os membros participantes do projeto ConectaBem, suas respect
 - Função: Consultor de Design
 - Discord: @filipe.sampaio
 
----
-
 ## Augusto
 - Função: UX/UI
 - Discord: @augustofernandes94
@@ -36,33 +30,47 @@ Esta página reúne os membros participantes do projeto ConectaBem, suas respect
 - Função: UX/UI Designer
 - Discord: @itsarandrade
 
----
-
 # Desenvolvimento
 
-## Polyanna
-- Função: Desenvolvedora
-- Discord: @polyannameira_dev
+## Carine
+- Função: 
+- Discord: @carineisabele
 
----
+## Igor
+- Função: 
+- Discord: @igor_52255
+
+## João
+- Função: 
+- Discord: @joao_utzig
 
 ## Julio
 - Função: 
 - Discord: @julio141
 
----
-
-## Miguel
+## Kaouê
 - Função: 
-- Discord: @toph_beifong8888
-
----
+- Discord: @kawbanga
 
 ## Mateus
 - Função: 
 - Discord: @mirach_
 
----
+## Miguel
+- Função: 
+- Discord: @toph_beifong8888
+
+## Pedro
+- Função: 
+- Discord: @pedromarcusso
+
+## Polyanna
+- Função: Desenvolvedora
+- Discord: @polyannameira_dev
+
+## Ryan
+- Função: 
+- Discord: @ryan_90970
 
 # Observações
 
