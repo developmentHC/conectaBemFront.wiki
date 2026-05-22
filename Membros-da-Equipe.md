@@ -53,11 +53,11 @@ Esta página reúne os membros participantes do projeto ConectaBem, suas respect
 - Discord: @kawbanga
 
 ## Mateus
-- Função: 
+- Função: QA 
 - Discord: @mirach_
 
 ## Miguel
-- Função: 
+- Função: QA 
 - Discord: @toph_beifong8888
 
 ## Pedro
