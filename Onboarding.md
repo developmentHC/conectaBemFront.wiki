@@ -8,6 +8,7 @@
 4. [Board de Design](https://www.figma.com/design/NtXWClFNNGscXzSd38vwmX/Squad-Design_ConectaBem_v.28.07.25?node-id=3498-33452&p=f&t=crH5yoLau58Stx8N-0)
 5. [Notion do Projeto](https://www.notion.so/Conceta-Bem-32854eecd2d28083b88bc2447689d2ea)
 6. [Documentação UX/UI](https://app.notion.com/p/3835f7ee2ff0807bab0eda201a99bbf3?v=3835f7ee2ff0802caba7000cee63e117)
+7. [Trello UX/UI](https://trello.com/b/xhohYwlo/conectabem-produto)
 
 
 # Ferramentas necessárias
