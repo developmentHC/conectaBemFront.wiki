@@ -22,23 +22,27 @@ Esta página reúne os membros participantes do projeto ConectaBem, suas respect
 - Função: Consultor de Design
 - Discord: @filipe.sampaio
 
-## Augusto
-- Função: UX/UI
-- Discord: @augustofernandes94
+## Igor
+- Função: 
+- Discord: @igor_52255
 
-## Sara
+## Fábio
+- Função: UX/UI
+- Discord: @m7zin
+
+## Taissa
 - Função: UX/UI Designer
-- Discord: @itsarandrade
+- Discord: @Tai.araujo
+
+## Vera
+- Função: 
+- Discord: @veraja1
 
 # Desenvolvimento
 
 ## Carine
 - Função: 
 - Discord: @carineisabele
-
-## Igor
-- Função: 
-- Discord: @igor_52255
 
 ## João
 - Função: 
